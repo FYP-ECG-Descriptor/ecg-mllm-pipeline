@@ -1,4 +1,11 @@
-drive-download-20260207T182254Z-1-003.zip
 __pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
 .DS_Store
-.ipynb_checkpoints/
+*.ipynb_checkpoints/
+drive-download-20260207T182254Z-1-001/
+ecg_embeddings_4056 2/
